@@ -49,3 +49,6 @@ android {
 dependencies {
     implementation(project(":feature"))
 }
+
+// Shared independent-app runtime (locked YCommon source, existing app identity retained).
+apply(from = rootProject.file("gradle/ycommon-runtime.gradle"))
